@@ -1,0 +1,13 @@
+name: "Feedback / Feature Request"
+description: "Suggest improvements to site navigation, structure, or experience"
+labels: [ "feedback" ]
+
+body:
+- type: textarea
+  id: idea
+  attributes:
+    label: Your idea
+    description: What would make extruded.fyi better?
+    placeholder: A global “Essentials” index would make it easier to browse…
+  validations:
+    required: true

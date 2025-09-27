@@ -1,0 +1,27 @@
+name: "New Topic Suggestion"
+description: "Propose a new page or subject for extruded.fyi"
+labels: [ "new-topic" ]
+
+body:
+- type: input
+  id: topic
+  attributes:
+    label: Suggested Topic
+    placeholder: "Example: Print bed adhesion, filament storage"
+  validations:
+    required: true
+
+- type: textarea
+  id: details
+  attributes:
+    label: Why is this useful?
+    description: Briefly explain why this topic would help readers.
+    placeholder: Many people struggle with adhesion; could be distilled into quick tips…
+  validations:
+    required: true
+
+- type: textarea
+  id: sources
+  attributes:
+    label: References
+    description: Optional — include links or sources we could draw from.

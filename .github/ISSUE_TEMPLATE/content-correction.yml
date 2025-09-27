@@ -1,0 +1,28 @@
+name: "Content Correction"
+description: "Report an error or outdated information on extruded.fyi"
+labels: [ "correction" ]
+
+body:
+- type: input
+  id: page
+  attributes:
+    label: Page URL
+    description: Link to the page where you found the issue.
+    placeholder: https://extruded.fyi/filament-drying
+  validations:
+    required: true
+
+- type: textarea
+  id: issue
+  attributes:
+    label: What's wrong?
+    description: Describe the error, missing info, or outdated content.
+    placeholder: The drying temperature listed for PETG is too low…
+  validations:
+    required: true
+
+- type: textarea
+  id: suggestion
+  attributes:
+    label: Suggested fix (if you know)
+    description: Optional — provide the correct info or source link.
